@@ -1,0 +1,5 @@
+city,station,overlap_days,corr,slope,intercept,days_added,used
+lahore,1894641,287,0.943,1.414,-5.43,360,True
+lahore,4515157,183,0.944,1.129,1.17,256,True
+islamabad,233470,662,0.999,0.999,0.05,538,True
+islamabad,4515644,97,0.802,0.716,23.08,0,False
