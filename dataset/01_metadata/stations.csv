@@ -1,0 +1,10 @@
+station_id,station_name,city,role,latitude,longitude,pm25_sensor_id,also_measures_pm10,first_reading_utc,last_reading_utc,calibration_overlap_days,calibration_corr,calibration_slope,calibration_intercept,days_added_to_city_series
+233470,Islamabad,islamabad,gap filler (calibrated to main),33.72561,73.11602,1343270,0,2021-08-26 15:00,2026-02-16 13:00,662.0,0.999,0.999,0.05,538.0
+4515644,"F-7, Islamabad",islamabad,gap filler (rejected: low correlation with main),33.72134,73.0561,13137731,0,2025-05-24 17:00,2026-11-29 07:00,97.0,0.802,0.716,23.08,0.0
+8634,US Diplomatic Post: Islamabad,islamabad,main,33.7235,73.11822,25066,0,2019-05-22 22:00,2025-03-04 12:00,,,,,
+8156,Karachi,karachi,main,24.8415,67.0091,23747,0,2019-05-22 22:00,2025-03-04 12:00,,,,,
+1894641,Lahore,lahore,gap filler (calibrated to main),31.54815,74.34396,7466365,1,2023-11-28 16:58,2026-08-31 20:03,287.0,0.943,1.414,-5.43,360.0
+4515157,"Barki, Lahore",lahore,gap filler (calibrated to main),31.45916,74.53963,13137726,0,2025-05-24 17:00,2026-11-29 07:00,183.0,0.944,1.129,1.17,256.0
+8664,US Diplomatic Post: Lahore,lahore,main,31.56008,74.33589,25135,0,2019-05-22 22:00,2025-03-04 12:00,,,,,
+3292849,Farhan Shah Labs,other (not merged),"downloaded, not used in the merged data",32.42431,74.52885,11480306,1,2024-11-30 01:00,2026-11-29 07:00,,,,,
+8088,Peshawar,peshawar,main,34.00585,71.53775,23455,0,2019-06-16 00:00,2025-03-24 23:00,,,,,

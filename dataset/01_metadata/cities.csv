@@ -1,0 +1,5 @@
+city,weather_lat,weather_lon,date_first,date_last,n_days,n_observed_pm25_days,pct_observed,n_interpolated_days,main_station_id,main_station_name,stations_contributing
+lahore,31.56,74.336,2019-05-23,2026-11-29,2748,2116,77.0,123,8664,US Diplomatic Post: Lahore,"8664, 1894641, 4515157"
+islamabad,33.724,73.118,2019-05-23,2026-11-29,2748,2038,74.2,102,8634,US Diplomatic Post: Islamabad,"8634, 233470"
+karachi,24.842,67.009,2019-05-23,2025-03-04,2113,1454,68.8,122,8156,Karachi,8156
+peshawar,34.006,71.538,2019-06-16,2025-03-25,2110,1609,76.3,116,8088,Peshawar,8088

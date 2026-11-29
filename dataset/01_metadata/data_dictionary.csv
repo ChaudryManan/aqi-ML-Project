@@ -1,0 +1,51 @@
+column,description,unit,type,appears_in_folders
+date,"Calendar day (local Pakistan time, Asia/Karachi)",YYYY-MM-DD,date,"06, 05, 02"
+city,City name (lowercase),-,text,"06, 05, 02, 01"
+year,Year of the date,-,integer,06
+month,Month of the date (1-12),-,integer,06
+day_of_week,"Day of week, 0 = Monday ... 6 = Sunday",-,integer,06
+is_smog_season,"1 if month is Nov, Dec, Jan or Feb (winter smog season), else 0",0/1,integer,06
+pm25_ugm3,Observed daily mean PM2.5 (fine particles). Empty when the day is missing. THIS IS THE TARGET SERIES,ug/m3,float,06
+pm25_status,"observed = real measurement, interpolated = filled across a gap of 2 days or less, missing = no data",-,text,06
+pm25_filled_ugm3,"PM2.5 with short gaps (<= 2 days) linearly interpolated. Use for lag features only, never as a target",ug/m3,float,06
+pm25_category,PM2.5 health category of the observed value (US EPA style; verify breakpoints before publishing),-,text,06
+pm25_source_station_id,OpenAQ location id of the station that supplied pm25_ugm3 that day,-,integer,06
+pm25_source_station_name,Name of that station,-,text,06
+temp_mean_c,Daily mean air temperature at 2 m,deg C,float,"06, 05"
+temp_min_c,Daily minimum air temperature at 2 m,deg C,float,"06, 05"
+temp_max_c,Daily maximum air temperature at 2 m,deg C,float,"06, 05"
+humidity_mean_pct,Daily mean relative humidity at 2 m,%,float,"06, 05"
+dew_point_mean_c,Daily mean dew point at 2 m,deg C,float,"06, 05"
+precipitation_sum_mm,Total rain/snow water in the day,mm,float,"06, 05"
+pressure_mean_hpa,Daily mean surface pressure,hPa,float,"06, 05"
+cloud_cover_mean_pct,Daily mean cloud cover,%,float,"06, 05"
+wind_speed_mean_ms,Daily mean wind speed at 10 m,m/s,float,"06, 05"
+wind_gust_max_ms,Strongest wind gust of the day at 10 m,m/s,float,"06, 05"
+solar_radiation_mean_wm2,Daily mean shortwave (sunlight) radiation,W/m2,float,"06, 05"
+wind_dir_mean_deg,"Average direction the wind blows FROM (0 = north, 90 = east)",degrees,float,06
+wind_dir_sin,Mean of sin(wind direction) over the day (direction as a number a model can use),-1..1,float,"06, 05"
+wind_dir_cos,Mean of cos(wind direction) over the day,-1..1,float,"06, 05"
+weather_lat,Latitude used to request the weather,degrees,float,05
+weather_lon,Longitude used to request the weather,degrees,float,05
+station_id,OpenAQ location id of the monitoring station,-,integer,"03, 02, 01"
+station_name,Station name,-,text,"03, 02, 01"
+pm25_daily_mean_ugm3,Mean of the hourly PM2.5 readings of that day; empty if fewer than 18 hours reported,ug/m3,float,02
+hours_reported,Number of hourly PM2.5 readings that day (max 24),hours,integer,02
+pm10_daily_mean_ugm3,"Daily mean PM10 (coarse particles), only for stations that measure it",ug/m3,float,02
+datetime_utc,"Start of the hour, UTC",YYYY-MM-DD HH:MM,text,"03, 04"
+datetime_local_pkt,"Start of the hour, Pakistan time (UTC+5)",YYYY-MM-DD HH:MM,text,"03, 04"
+pm25_ugm3 (hourly),Hourly mean PM2.5 reading,ug/m3,float,03
+pm10_ugm3,Hourly mean PM10 reading (only some stations),ug/m3,float,03
+temperature_c,Hourly air temperature at 2 m,deg C,float,04
+humidity_pct,Hourly relative humidity at 2 m,%,float,04
+dew_point_c,Hourly dew point at 2 m,deg C,float,04
+precipitation_mm,Rain in the preceding hour,mm,float,04
+pressure_hpa,Hourly surface pressure,hPa,float,04
+cloud_cover_pct,Hourly cloud cover,%,float,04
+wind_speed_ms,Hourly wind speed at 10 m,m/s,float,04
+wind_direction_deg,Hourly wind direction at 10 m (FROM; 0 = north),degrees,float,04
+wind_gust_ms,Hourly wind gust at 10 m,m/s,float,04
+solar_radiation_wm2,Hourly shortwave radiation,W/m2,float,04
+latitude / longitude,Station coordinates,degrees,float,01
+role,main = primary series of the city; gap filler = used only to fill missing days after calibration,-,text,01
+calibration_corr / slope / intercept,How a gap-filler station was matched to the main one on overlapping days: main = intercept + slope * station,-,float,01
